@@ -1,0 +1,23 @@
+{
+  "name": "reajuste",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lucasfribeiro/reajuste.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/lucasfribeiro/reajuste/issues"
+  },
+  "homepage": "https://github.com/lucasfribeiro/reajuste#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
